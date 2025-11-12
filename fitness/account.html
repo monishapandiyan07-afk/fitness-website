@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Account</title>
+    <link rel="stylesheet" href="header.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+    body {
+  margin: 0;
+  background: #f5f7fa;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.account-container {
+  display: flex;
+  max-width: 950px;
+  margin: 35px auto;
+  background: #f5f7fa;
+  min-height: 95vh;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 50px 0 0 30px;
+  min-width: 222px;
+}
+
+.sidebar-btn {
+  background: #fff;
+  border: none;
+  box-shadow: 2px 2px 7px #e0e0e0;
+  font-size: 1.1rem;
+  padding: 17px 0px;
+  border-radius: 9px;
+  cursor: pointer;
+  outline: none;
+  color: #333;
+  transition: background 0.18s, color 0.18s;
+}
+
+.sidebar-btn.active,
+.sidebar-btn:hover {
+  background: #f44336;
+  color: #fff;
+  box-shadow: 2px 2px 7px #faada6;
+}
+
+.profile-section {
+  flex: 1;
+  padding: 45px 55px 25px 35px;
+}
+
+.header-row {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 22px;
+}
+
+.header-row h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+}
+
+.profile-pic {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #fff;
+  box-shadow: 2px 2px 8px #ccc;
+}
+
+.profile-form {
+  margin-top: 30px;
+}
+
+.form-row {
+  display: flex;
+  gap: 28px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 19px;
+  flex: 1;
+}
+
+.full-width {
+  width: 100%;
+}
+
+label {
+  margin-bottom: 6px;
+  font-size: 0.98rem;
+}
+
+.input-red {
+  border: none;
+  background: #f44336;
+  color: #fff;
+  padding: 15px 13px;
+  font-size: 1.07rem;
+  border-radius: 8px;
+  box-shadow: 1px 2px 5px #ebd1d1;
+  outline: none;
+  margin-bottom: 2px;
+  margin-top: 2px;
+}
+
+.input-red::placeholder {
+  color: #ffeaea;
+}
+
+.update-btn {
+  width: 220px;
+  margin: 22px auto 0;
+  display: block;
+  background: #f44336;
+  color: #fff;
+  border: none;
+  padding: 13px 0;
+  border-radius: 30px;
+  font-size: 1.07rem;
+  box-shadow: 1px 2px 5px #ebd1d1;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.update-btn:hover {
+  background: #c02619;
+}
+
+</style></head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="logo.jpg" alt="Logo">
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="/Home.html" class="active">Home</a></li>
+        <li><a href="/program.html">Programs</a></li>
+        <li><a href="/tracking.html">Tracking</a></li>
+        <li><a href="/subscription.html">Subscriptions</a></li>
+        <li><a href="/blog.html">Blogs</a></li>
+        <li><a href="/contact.html">Contact us</a></li>
+      </ul>
+
+      <div class="search-box">
+        <input type="text" placeholder="Search programs">
+        <i class="fa fa-search"></i>
+      </div>
+
+      <div class="icons">
+        <img src="person.jpg" alt="Profile" class="profile">
+       <a href="/wishlist.html"><i class="fa-regular fa-heart"></i></a>
+        
+         <button class="open-btn" onclick="openPopup()"><i class="fa-regular fa-bell"></i></button>
+
+  <div class="popup" id="popupBox">
+    <h2>Program Notification Messages</h2>
+    <p>1. New program Available</p>
+    <p><strong>New program Alert!</strong></p>
+    <p>Advanced fitnesswellness Techniques is now live. Start learning the latest in worldwide and user flows today.</p>
+    <button class="close-btn" onclick="closePopup()">Close</button>
+  </div>
+
+  <script>
+    const popup = document.getElementById("popupBox");
+
+    function openPopup() {
+      popup.style.display = "block";
+    }
+
+    function closePopup() {
+      popup.style.display = "none";
+    }
+  </script>
+       
+      </div>
+    </nav>
+  </header>
+  <main class="account-container">
+    <aside class="sidebar">
+      <button class="sidebar-btn active">Personal Information</button>
+      <button class="sidebar-btn">My Program</button>
+      <button class="sidebar-btn">Password Manager</button>
+      <button class="sidebar-btn">Logout</button>
+    </aside>
+    <section class="profile-section">
+      <div class="header-row">
+        <h1>My Account</h1>
+        <img src="person.jpg" alt="Profile" class="profile-pic">
+      </div>
+      <form class="profile-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label>First Name</label>
+            <input type="text" class="input-red">
+          </div>
+          <div class="form-group">
+            <label>Last Name</label>
+            <input type="text" class="input-red">
+          </div>
+        </div>
+        <div class="form-group full-width">
+          <label>E-mail</label>
+          <input type="email" placeholder="Enter your e-mail" class="input-red">
+        </div>
+        <div class="form-group full-width">
+          <label>Phone</label>
+          <input type="text" class="input-red">
+        </div>
+        <div class="form-group full-width">
+          <label>Gender</label>
+          <input type="text" class="input-red">
+        </div>
+        <button type="button" class="update-btn" onclick="updateChange()">Update Change</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-container">
+
+      <div class="footer-column">
+        <img src="logo.png" alt="Logo" class="logof">
+        <h3>About Us</h3>
+        <ul>
+          <li><a href="#">Who We Are</a></li>
+          <li><a href="#">Our Mission</a></li>
+          <li><a href="#">How It Works</a></li>
+          <li><a href="#">Success</a></li>
+          <li><a href="#">Courses</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#">Browse</a></li>
+          <li><a href="#">Packages</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="#">Support</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Feature</h3>
+        <ul>
+          <li><a href="#">HIIT</a></li>
+          <li><a href="#">Strength Yoga</a></li>
+          <li><a href="#">Cardio</a></li>
+          <li><a href="#">Cycling</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column contact">
+        <h3>Contact & Social</h3>
+        <p>123 saik Street, Chennai, TN</p>
+        <p>+91-7867980-688</p>
+        <p><a href="mailto:Fitness@Fitnesscenter.com">Fitness@Fitnesscenter.com</a></p>
+        <img src="dumbbell.jpg" alt="Fitness" class="footer-img">
+
+        <div class="social-icons">
+          <span>Follow Us On :</span>
+          <div class="icons">
+            <a href="#"><i class="fa-brands fa-google"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Fitness center. All rights reserved.</p>
+      <p><a href="#">Terms & Conditions</a> | <a href="#">Privacy Policy</a></p>
+    </div>
+  </footer>
+  <script>
+    function updateChange() {
+  alert('Changes updated!');
+}
+</script>
+</body>
+</html>

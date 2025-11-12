@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wishlist Section</title>
+    <link rel="stylesheet" href="header.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+    body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f9fbfd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.wishlist-section {
+  width: 80%;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  padding: 20px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.table-header {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr 1fr 1.2fr;
+  background-color: #ff4b2b;
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.table-row {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr 1fr 1.2fr;
+  align-items: center;
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.program img {
+  width: 70px;
+  height: 70px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.status button {
+  background-color: #ff4b2b;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.status button:hover {
+  background-color: #e13b1f;
+}
+
+</style></head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="logo.jpg" alt="Logo">
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="/Home.html" class="active">Home</a></li>
+        <li><a href="/program.html">Programs</a></li>
+        <li><a href="/tracking.html">Tracking</a></li>
+        <li><a href="/subscription.html">Subscriptions</a></li>
+        <li><a href="/blog.html">Blogs</a></li>
+        <li><a href="/contact.html">Contact us</a></li>
+      </ul>
+
+      <div class="search-box">
+        <input type="text" placeholder="Search programs">
+        <i class="fa fa-search"></i>
+      </div>
+
+      <div class="icons">
+        <img src="person.jpg" alt="Profile" class="profile">
+       <a href="/wishlist.html"><i class="fa-regular fa-heart"></i></a>
+        
+         <button class="open-btn" onclick="openPopup()"><i class="fa-regular fa-bell"></i></button>
+
+  <div class="popup" id="popupBox">
+    <h2>Program Notification Messages</h2>
+    <p>1. New program Available</p>
+    <p><strong>New program Alert!</strong></p>
+    <p>Advanced fitnesswellness Techniques is now live. Start learning the latest in worldwide and user flows today.</p>
+    <button class="close-btn" onclick="closePopup()">Close</button>
+  </div>
+
+  <script>
+    const popup = document.getElementById("popupBox");
+
+    function openPopup() {
+      popup.style.display = "block";
+    }
+
+    function closePopup() {
+      popup.style.display = "none";
+    }
+  </script>
+       
+      </div>
+    </nav>
+  </header>
+  <div class="wishlist-section">
+    <h2>Wishlist Section</h2>
+    <div class="table-header">
+      <div>My Program</div>
+      <div>Names</div>
+      <div>Subscription</div>
+      <div>Start Date</div>
+      <div>Subscription Status</div>
+    </div>
+
+    <div class="table-row">
+      <div class="program">
+        <img src="9c6596dcb6a173e3706c712d6910d4d74a605f53.jpg" alt="Program" />
+      </div>
+      <div class="name">Weight loss program</div>
+      <div class="subscription">Rs.2,500/Mon</div>
+      <div class="date">22 July 2025</div>
+      <div class="status">
+        <button id="subBtn" onclick="addSubscription()">Add Subscription</button>
+      </div>
+    </div>
+  </div>
+<footer class="footer">
+    <div class="footer-container">
+
+      <div class="footer-column">
+        <img src="logo.png" alt="Logo" class="logof">
+        <h3>About Us</h3>
+        <ul>
+          <li><a href="#">Who We Are</a></li>
+          <li><a href="#">Our Mission</a></li>
+          <li><a href="#">How It Works</a></li>
+          <li><a href="#">Success</a></li>
+          <li><a href="#">Courses</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#">Browse</a></li>
+          <li><a href="#">Packages</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="#">Support</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Feature</h3>
+        <ul>
+          <li><a href="#">HIIT</a></li>
+          <li><a href="#">Strength Yoga</a></li>
+          <li><a href="#">Cardio</a></li>
+          <li><a href="#">Cycling</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column contact">
+        <h3>Contact & Social</h3>
+        <p>123 saik Street, Chennai, TN</p>
+        <p>+91-7867980-688</p>
+        <p><a href="mailto:Fitness@Fitnesscenter.com">Fitness@Fitnesscenter.com</a></p>
+        <img src="dumbbell.jpg" alt="Fitness" class="footer-img">
+
+        <div class="social-icons">
+          <span>Follow Us On :</span>
+          <div class="icons">
+            <a href="#"><i class="fa-brands fa-google"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Fitness center. All rights reserved.</p>
+      <p><a href="#">Terms & Conditions</a> | <a href="#">Privacy Policy</a></p>
+    </div>
+  </footer>
+  <script>
+    function addSubscription() {
+  const btn = document.getElementById("subBtn");
+  btn.innerText = "Subscribed";
+  btn.style.backgroundColor = "#28a745";
+  btn.disabled = true;
+}
+
+  </script>
+</body>
+</html>

@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Video Program</title>
+  <link rel="stylesheet" href="header.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f9fbfd;
+  margin: 0;
+  padding: 0;
+}
+
+.video-program-container {
+  width: 85%;
+  margin: 40px auto;
+}
+
+h2 {
+  text-align: center;
+  color: #222;
+  margin-bottom: 30px;
+}
+
+.main-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  align-items: flex-start;
+  margin-bottom: 30px;
+}
+
+.video-thumbnail img {
+  width: 350px;
+  height: 230px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.video-info {
+  flex: 1 1 400px;
+}
+
+.video-info h3 {
+  margin-top: 0;
+  color: #222;
+  font-size: 18px;
+}
+
+.video-info p {
+  color: #444;
+  line-height: 1.6;
+}
+
+.progress-bar-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.progress-bar {
+  flex: 1;
+  height: 8px;
+  background-color: #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  background-color: #ff4b2b;
+  border-radius: 10px;
+}
+
+.video-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.video-card {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 15px 20px;
+  display: grid;
+  grid-template-columns: 2fr 1fr 3fr 40px;
+  align-items: center;
+  gap: 10px;
+}
+
+.video-title {
+  font-weight: 500;
+  color: #222;
+}
+
+.duration {
+  color: #777;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.progress-mini {
+  height: 6px;
+  background-color: #eee;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-mini .progress {
+  height: 100%;
+  background-color: #ff4b2b;
+}
+
+.arrow {
+  font-size: 18px;
+  color: #ff4b2b;
+  text-align: right;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.arrow:hover {
+  transform: scale(1.2);
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="logo.jpg" alt="Logo">
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="/Home.html" class="active">Home</a></li>
+        <li><a href="/program.html">Programs</a></li>
+        <li><a href="/tracking.html">Tracking</a></li>
+        <li><a href="/subscription.html">Subscriptions</a></li>
+        <li><a href="/blog.html">Blogs</a></li>
+        <li><a href="/contact.html">Contact us</a></li>
+      </ul>
+
+      <div class="search-box">
+        <input type="text" placeholder="Search programs">
+        <i class="fa fa-search"></i>
+      </div>
+
+      <div class="icons">
+        <img src="person.jpg" alt="Profile" class="profile">
+       <a href="/wishlist.html"><i class="fa-regular fa-heart"></i></a>
+        
+         <button class="open-btn" onclick="openPopup()"><i class="fa-regular fa-bell"></i></button>
+
+  <div class="popup" id="popupBox">
+    <h2>Program Notification Messages</h2>
+    <p>1. New program Available</p>
+    <p><strong>New program Alert!</strong></p>
+    <p>Advanced fitnesswellness Techniques is now live. Start learning the latest in worldwide and user flows today.</p>
+    <button class="close-btn" onclick="closePopup()">Close</button>
+  </div>
+
+  <script>
+    const popup = document.getElementById("popupBox");
+
+    function openPopup() {
+      popup.style.display = "block";
+    }
+
+    function closePopup() {
+      popup.style.display = "none";
+    }
+  </script>
+       
+      </div>
+    </nav>
+  </header>
+  <section class="video-program-container">
+    <h2>Video program</h2>
+
+    <div class="main-section">
+      <div class="video-thumbnail">
+        <img src="c63baff1440d743600c87aa9ee9a0395c1f82f43.jpg" alt="Weight loss video" />
+      </div>
+      <div class="video-info">
+        <h3><i class="fa fa-play-circle"></i> Weight loss session program</h3>
+        <p>
+          Shed fat, boost energy, and build lifelong healthy habits with our expertly designed Weight Loss Program.
+          This plan is ideal for individuals aiming to burn calories efficiently, tone their body, and stay motivated
+          throughout their journey.
+        </p>
+
+        <div class="progress-bar-section">
+          <span>8/12 videos</span>
+          <div class="progress-bar">
+            <div class="progress" style="width: 60%;"></div>
+          </div>
+          <span>60%</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="video-list">
+      <div class="video-card">
+        <div class="video-title">
+          <i class="fa fa-play-circle"></i> Introduction to Weight loss
+        </div>
+        <div class="duration">
+          <i class="fa fa-clock"></i> 1 Min 12 Sec
+        </div>
+        <div class="progress-mini">
+          <div class="progress" style="width: 90%;"></div>
+        </div>
+        <div class="arrow">▶</div>
+      </div>
+
+      <div class="video-card">
+        <div class="video-title">
+          <i class="fa fa-play-circle"></i> Introduction to Nutrition and meal plans
+        </div>
+        <div class="duration">
+          <i class="fa fa-clock"></i> 1 Min 12 Sec
+        </div>
+        <div class="progress-mini">
+          <div class="progress" style="width: 70%;"></div>
+        </div>
+        <div class="arrow">▶</div>
+      </div>
+
+      <div class="video-card">
+        <div class="video-title">
+          <i class="fa fa-play-circle"></i> Introduction to Expert tips and coaching
+        </div>
+        <div class="duration">
+          <i class="fa fa-clock"></i> 1 Min 12 Sec
+        </div>
+        <div class="progress-mini">
+          <div class="progress" style="width: 40%;"></div>
+        </div>
+        <div class="arrow">▶</div>
+      </div>
+
+      <div class="video-card">
+        <div class="video-title">
+          <i class="fa fa-play-circle"></i> Introduction to Motivational challenge
+        </div>
+        <div class="duration">
+          <i class="fa fa-clock"></i> 1 Min 12 Sec
+        </div>
+        <div class="progress-mini">
+          <div class="progress" style="width: 20%;"></div>
+        </div>
+        <div class="arrow">▶</div>
+      </div>
+    </div>
+  </section>
+<footer class="footer">
+    <div class="footer-container">
+
+      <div class="footer-column">
+        <img src="logo.png" alt="Logo" class="logof">
+        <h3>About Us</h3>
+        <ul>
+          <li><a href="#">Who We Are</a></li>
+          <li><a href="#">Our Mission</a></li>
+          <li><a href="#">How It Works</a></li>
+          <li><a href="#">Success</a></li>
+          <li><a href="#">Courses</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#">Browse</a></li>
+          <li><a href="#">Packages</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="#">Support</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Feature</h3>
+        <ul>
+          <li><a href="#">HIIT</a></li>
+          <li><a href="#">Strength Yoga</a></li>
+          <li><a href="#">Cardio</a></li>
+          <li><a href="#">Cycling</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column contact">
+        <h3>Contact & Social</h3>
+        <p>123 saik Street, Chennai, TN</p>
+        <p>+91-7867980-688</p>
+        <p><a href="mailto:Fitness@Fitnesscenter.com">Fitness@Fitnesscenter.com</a></p>
+        <img src="dumbbell.jpg" alt="Fitness" class="footer-img">
+
+        <div class="social-icons">
+          <span>Follow Us On :</span>
+          <div class="icons">
+            <a href="#"><i class="fa-brands fa-google"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Fitness center. All rights reserved.</p>
+      <p><a href="#">Terms & Conditions</a> | <a href="#">Privacy Policy</a></p>
+    </div>
+  </footer>
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <script> 
+  console.log("Video program loaded successfully!");
+  </script>
+</body>
+</html>

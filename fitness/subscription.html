@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Program and Subscription</title>
+    <link rel="stylesheet" href="header.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body {
+  background: #f5f7fa;
+  font-family: 'Courier New', Courier, monospace;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  margin: 30px auto;
+  max-width: 850px;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  letter-spacing: 2px;
+  font-size: 2rem;
+  margin-bottom: 36px;
+}
+
+.premium-plan {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  margin-bottom: 35px;
+}
+
+.plan-card {
+  background: #fff;
+  box-shadow: 1px 2px 8px #e0e8ef;
+  padding: 32px 38px 24px 38px;
+  border-radius: 10px;
+  min-width: 270px;
+  position: relative;
+}
+
+.plan-card h2 {
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.plan-price {
+  color: #1ba162;
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+.per-month {
+  color: #60667a;
+  font-size: 1rem;
+}
+
+.free-trial {
+  position: absolute;
+  right: 32px;
+  top: 25px;
+  background: #2565ae;
+  color: #fff;
+  font-size: 0.88rem;
+  padding: 3px 12px;
+  border-radius: 6px;
+  letter-spacing: 1px;
+}
+
+.progress-chart span {
+  font-size: 0.85rem;
+  color: #333;
+}
+
+.features {
+  margin-top: 18px;
+  list-style: none;
+  padding: 0;
+}
+
+.features li {
+  margin-bottom: 8px;
+  font-size: 1rem;
+}
+
+.dot {
+  display: inline-block;
+  margin-right: 7px;
+  height: 11px;
+  width: 11px;
+  border-radius: 50%;
+  vertical-align: -1px;
+}
+.green { background: #22a844; }
+
+.start-btn {
+  background: #f45d48;
+  color: #fff;
+  font-size: 1.09rem;
+  padding: 14px 40px;
+  margin-left: 25px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 1px 2px 6px #f7bdb9;
+  transition: background 0.2s;
+}
+
+.start-btn:hover {
+  background: #ed3c1b;
+}
+
+.weight-loss-section {
+  display: flex;
+  gap: 32px;
+  margin-top: 36px;
+}
+
+.program-image {
+  width: 52%;
+  position: relative;
+}
+
+.program-image img {
+  max-width: 100%;
+  border-radius: 10px 10px 0 0;
+  display: block;
+}
+
+.info-bar {
+  background: #e23d3d;
+  color: #fff;
+  padding: 16px 15px 11px 15px;
+  border-radius: 0 0 10px 10px;
+  position: relative;
+  font-size: 1.12rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.stars {
+  color: #ffe066;
+  letter-spacing: 1px;
+}
+
+.program-details {
+  flex: 1 1 0;
+  padding-top: 8px;
+}
+
+.program-details h3 {
+  margin: 0;
+  margin-bottom: 14px;
+  font-size: 1.17rem;
+}
+
+.whats-included {
+  margin-top: 19px;
+}
+
+.whats-included ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.whats-included li {
+  margin-bottom: 11px;
+  padding-left: 17px;
+  position: relative;
+}
+
+.whats-included li::before {
+  content: '•';
+  position: absolute;
+  left: 2px;
+  color: #22a844;
+  font-weight: bold;
+}
+
+  </style>
+</head>
+<body>
+ <header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="logo.jpg" alt="Logo">
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="/Home.html" class="active">Home</a></li>
+        <li><a href="/program.html">Programs</a></li>
+        <li><a href="/tracking.html">Tracking</a></li>
+        <li><a href="/subscription.html">Subscriptions</a></li>
+        <li><a href="/blog.html">Blogs</a></li>
+        <li><a href="/contact.html">Contact us</a></li>
+      </ul>
+
+      <div class="search-box">
+        <input type="text" placeholder="Search programs">
+        <i class="fa fa-search"></i>
+      </div>
+
+      <div class="icons">
+        <img src="person.jpg" alt="Profile" class="profile">
+       <a href="/wishlist.html"><i class="fa-regular fa-heart"></i></a>
+        
+         <button class="open-btn" onclick="openPopup()"><i class="fa-regular fa-bell"></i></button>
+
+  <div class="popup" id="popupBox">
+    <h2>Program Notification Messages</h2>
+    <p>1. New program Available</p>
+    <p><strong>New program Alert!</strong></p>
+    <p>Advanced fitnesswellness Techniques is now live. Start learning the latest in worldwide and user flows today.</p>
+    <button class="close-btn" onclick="closePopup()">Close</button>
+  </div>
+
+  <script>
+    const popup = document.getElementById("popupBox");
+
+    function openPopup() {
+      popup.style.display = "block";
+    }
+
+    function closePopup() {
+      popup.style.display = "none";
+    }
+  </script>
+       
+      </div>
+    </nav>
+  </header>
+  <main>
+    <h1>My Program and subscription</h1>
+    <section class="premium-plan">
+      <div class="plan-card">
+        <h2>Premium Plan</h2>
+        <span class="free-trial">14 Days Free Trail</span>
+        <div class="plan-price">$39/<span class="per-month">Mon</span></div>
+        <div class="progress-chart">
+          <span>WEEKLY PROGRESS</span>
+          <img src="35e50162b364dccb69c3d45d782aabc28de84b0a.png" alt="weekly progress graph" style="width:100px;height:45px;vertical-align:middle;">
+        </div>
+        <ul class="features">
+          <li><span class="dot green"></span>Access to advanced workouts</li>
+          <li><span class="dot green"></span>Group challenges</li>
+          <li><span class="dot green"></span>All Resources</li>
+          <li><span class="dot green"></span>Nutrition tracking</li>
+          <li><span class="dot green"></span>Trainer support</li>
+        </ul>
+      </div>
+      <button class="start-btn" onclick="startProgram()">Start program</button>
+    </section>
+    <section class="weight-loss-section">
+      <div class="program-image">
+        <img src="9c6596dcb6a173e3706c712d6910d4d74a605f53.jpg" alt="Weight Loss Program" />
+        <div class="info-bar">
+          <div>
+            <strong>Weight loss program</strong><br>
+            30 days Duration Period<br>
+            <span>Rs.2,500/Month</span>
+          </div>
+          <div>
+            Trainer : Sofiya thompson <br>
+            <span class="stars">★★★★★</span>
+          </div>
+        </div>
+      </div>
+      <div class="program-details">
+        <h3>The weight loss Program - 2025</h3>
+        <p>
+          Shed fat, boost energy, and build lifelong healthy habits with our expertly designed Weight Loss Program. 
+          This plan is ideal for individuals aiming to burn calories efficiently, tone their body, and stay motivated throughout their journey.
+        </p>
+        <div class="whats-included">
+          <strong>Whats:Included</strong>
+          <ul>
+            <li>Daily Guided Workouts</li>
+            <li>Nutrition & Meal Plans</li>
+            <li>Weekly Progress Tracking</li>
+            <li>Motivational Challenges</li>
+            <li>Expert Tips & Coaching</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-container">
+
+      <div class="footer-column">
+        <img src="logo.png" alt="Logo" class="logof">
+        <h3>About Us</h3>
+        <ul>
+          <li><a href="#">Who We Are</a></li>
+          <li><a href="#">Our Mission</a></li>
+          <li><a href="#">How It Works</a></li>
+          <li><a href="#">Success</a></li>
+          <li><a href="#">Courses</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#">Browse</a></li>
+          <li><a href="#">Packages</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="#">Support</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Feature</h3>
+        <ul>
+          <li><a href="#">HIIT</a></li>
+          <li><a href="#">Strength Yoga</a></li>
+          <li><a href="#">Cardio</a></li>
+          <li><a href="#">Cycling</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column contact">
+        <h3>Contact & Social</h3>
+        <p>123 saik Street, Chennai, TN</p>
+        <p>+91-7867980-688</p>
+        <p><a href="mailto:Fitness@Fitnesscenter.com">Fitness@Fitnesscenter.com</a></p>
+        <img src="dumbbell.jpg" alt="Fitness" class="footer-img">
+
+        <div class="social-icons">
+          <span>Follow Us On :</span>
+          <div class="icons">
+            <a href="#"><i class="fa-brands fa-google"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Fitness center. All rights reserved.</p>
+      <p><a href="#">Terms & Conditions</a> | <a href="#">Privacy Policy</a></p>
+    </div>
+  </footer>
+  <script>
+function startProgram() {
+  alert('Program Started!');
+}
+
+  </script>
+</body>
+</html>

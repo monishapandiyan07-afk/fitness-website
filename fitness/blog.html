@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fitness Blogs</title>
+    <link rel="stylesheet" href="header.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #fff;
+      color: #333;
+      line-height: 1.6;
+      padding: 40px 10%;
+    }
+
+    .blog-section {
+      text-align: center;
+    }
+
+    .blog-section h2 {
+      font-size: 2rem;
+      margin-bottom: 5px;
+      color: #111;
+    }
+
+    .blog-section p.subtitle {
+      color: #777;
+      margin-bottom: 40px;
+    }
+
+    /* First Blog */
+    .blog {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 40px;
+      margin-bottom: 60px;
+    }
+
+    .blog img {
+      width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .blog-content {
+      max-width: 500px;
+      text-align: left;
+    }
+
+    .blog-content h3 {
+      color: #000;
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+    }
+
+    .blog-content p {
+      color: #555;
+    }
+
+    /* Middle Tip Section */
+    .tips {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .tips h4 {
+      font-size: 1rem;
+      color: #666;
+      font-weight: 500;
+    }
+
+    /* Second Blog */
+    .blog.second {
+      flex-direction: row-reverse;
+    }
+
+    @media (max-width: 768px) {
+      body {
+        padding: 20px;
+      }
+      .blog {
+        flex-direction: column;
+        text-align: center;
+      }
+      .blog-content {
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+<header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="logo.jpg" alt="Logo">
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="/Home.html" class="active">Home</a></li>
+        <li><a href="/program.html">Programs</a></li>
+        <li><a href="/tracking.html">Tracking</a></li>
+        <li><a href="/subscription.html">Subscriptions</a></li>
+        <li><a href="/blog.html">Blogs</a></li>
+        <li><a href="/contact.html">Contact us</a></li>
+      </ul>
+
+      <div class="search-box">
+        <input type="text" placeholder="Search programs">
+        <i class="fa fa-search"></i>
+      </div>
+
+      <div class="icons">
+        <img src="person.jpg" alt="Profile" class="profile">
+       <a href="/wishlist.html"><i class="fa-regular fa-heart"></i></a>
+        
+         <button class="open-btn" onclick="openPopup()"><i class="fa-regular fa-bell"></i></button>
+
+  <div class="popup" id="popupBox">
+    <h2>Program Notification Messages</h2>
+    <p>1. New program Available</p>
+    <p><strong>New program Alert!</strong></p>
+    <p>Advanced fitnesswellness Techniques is now live. Start learning the latest in worldwide and user flows today.</p>
+    <button class="close-btn" onclick="closePopup()">Close</button>
+  </div>
+
+  <script>
+    const popup = document.getElementById("popupBox");
+
+    function openPopup() {
+      popup.style.display = "block";
+    }
+
+    function closePopup() {
+      popup.style.display = "none";
+    }
+  </script>
+       
+      </div>
+    </nav>
+  </header>
+  <section class="blog-section">
+    <h2>Our Fitness Blogs</h2>
+    <p class="subtitle">Fitness & Health Insights</p>
+
+    <!-- First Blog -->
+    <div class="blog">
+      <img src="17606662fd52924eb0bcd4bbcc7dabd3b42a42e2.jpg" alt="Healthy Foods">
+      <div class="blog-content">
+        <h3>Top 5 Nutrition Tips for Faster Recovery</h3>
+        <p>Fuel your body the right way! Learn how balanced meals and proper hydration can speed up recovery and support muscle growth.</p>
+
+        <h3>10-Minute Workouts for Busy Professionals</h3>
+        <p>No time? No problem. Try these short, high-impact routines you can do anywhere to burn calories and boost stamina.</p>
+      </div>
+    </div>
+
+    <!-- Tip Text Section -->
+    <div class="tips">
+      <p>Tips, guides, and motivation to keep you moving strong.</p>
+      <h4>How to Use Wearables to Improve Performance</h4>
+    </div>
+
+    <!-- Second Blog -->
+    <div class="blog second">
+      <img src="8c84a5f8040cd929bf7f6c27bf5fd6754a2ce30a.jpg" alt="Fitness Tracker">
+      <div class="blog-content">
+        <h3>Top 5 Fitness Apps to Track Your Progress in 2025</h3>
+        <p>1. From tracking heart rate to sleep cycles, discover how wearables can help maximize your training efficiency.</p>
+        <p>2. Tracking your progress helps you stay accountable and visualize your journey. Even small improvements like an extra rep or faster mile can be powerful motivators.</p>
+      </div>
+    </div>
+  </section>
+<footer class="footer">
+    <div class="footer-container">
+
+      <div class="footer-column">
+        <img src="logo.png" alt="Logo" class="logof">
+        <h3>About Us</h3>
+        <ul>
+          <li><a href="#">Who We Are</a></li>
+          <li><a href="#">Our Mission</a></li>
+          <li><a href="#">How It Works</a></li>
+          <li><a href="#">Success</a></li>
+          <li><a href="#">Courses</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#">Browse</a></li>
+          <li><a href="#">Packages</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="#">Support</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Feature</h3>
+        <ul>
+          <li><a href="#">HIIT</a></li>
+          <li><a href="#">Strength Yoga</a></li>
+          <li><a href="#">Cardio</a></li>
+          <li><a href="#">Cycling</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column contact">
+        <h3>Contact & Social</h3>
+        <p>123 saik Street, Chennai, TN</p>
+        <p>+91-7867980-688</p>
+        <p><a href="mailto:Fitness@Fitnesscenter.com">Fitness@Fitnesscenter.com</a></p>
+        <img src="dumbbell.jpg" alt="Fitness" class="footer-img">
+
+        <div class="social-icons">
+          <span>Follow Us On :</span>
+          <div class="icons">
+            <a href="#"><i class="fa-brands fa-google"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Fitness center. All rights reserved.</p>
+      <p><a href="#">Terms & Conditions</a> | <a href="#">Privacy Policy</a></p>
+    </div>
+  </footer>
+</body>
+</html>

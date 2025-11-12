@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weight Loss Program</title>
+    <link rel="stylesheet" href="header.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f9fbfd;
+  margin: 0;
+  padding: 0;
+}
+
+.program-container {
+  width: 90%;
+  margin: 40px auto;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+.program-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.left-section {
+  flex: 1 1 350px;
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.image-container {
+  position: relative;
+}
+
+.image-container img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.image-container button {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #ff4b2b;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 14px;
+}
+
+.image-container button:hover {
+  background-color: #e13b1f;
+}
+
+.program-details {
+  background-color: #ff4b2b;
+  color: white;
+  padding: 20px;
+}
+
+.program-details h3 {
+  margin-top: 0;
+}
+
+.program-details p {
+  margin: 6px 0;
+}
+
+.rating {
+  color: gold;
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+.right-section {
+  flex: 1 1 400px;
+}
+
+.right-section h3 {
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.right-section p {
+  line-height: 1.6;
+  color: #444;
+}
+
+.included h4 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.included ul {
+  list-style: none;
+  padding-left: 0;
+  color: #333;
+}
+
+.included li {
+  margin: 6px 0;
+}
+
+.buttons-group {
+  display: flex;
+  gap: 20px;
+  margin-top: 15px;
+}
+
+.buttons-group label {
+  font-size: 15px;
+  color: #333;
+  cursor: pointer;
+}
+
+.start-btn {
+  background-color: #ff4b2b;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: 0.3s;
+}
+
+.start-btn:hover {
+  background-color: #e13b1f;
+}
+
+  </style>
+</head>
+<body>
+ <header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="logo.jpg" alt="Logo">
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="/Home.html" class="active">Home</a></li>
+        <li><a href="/program.html">Programs</a></li>
+        <li><a href="/tracking.html">Tracking</a></li>
+        <li><a href="/subscription.html">Subscriptions</a></li>
+        <li><a href="/blog.html">Blogs</a></li>
+        <li><a href="/contact.html">Contact us</a></li>
+      </ul>
+
+      <div class="search-box">
+        <input type="text" placeholder="Search programs">
+        <i class="fa fa-search"></i>
+      </div>
+
+      <div class="icons">
+        <img src="person.jpg" alt="Profile" class="profile">
+       <a href="/wishlist.html"><i class="fa-regular fa-heart"></i></a>
+        
+         <button class="open-btn" onclick="openPopup()"><i class="fa-regular fa-bell"></i></button>
+
+  <div class="popup" id="popupBox">
+    <h2>Program Notification Messages</h2>
+    <p>1. New program Available</p>
+    <p><strong>New program Alert!</strong></p>
+    <p>Advanced fitnesswellness Techniques is now live. Start learning the latest in worldwide and user flows today.</p>
+    <button class="close-btn" onclick="closePopup()">Close</button>
+  </div>
+
+  <script>
+    const popup = document.getElementById("popupBox");
+
+    function openPopup() {
+      popup.style.display = "block";
+    }
+
+    function closePopup() {
+      popup.style.display = "none";
+    }
+  </script>
+       
+      </div>
+    </nav>
+  </header>
+  <section class="program-container">
+    <h2>Weight loss program</h2>
+
+    <div class="program-content">
+      <div class="left-section">
+        <div class="image-container">
+          <img src="9c6596dcb6a173e3706c712d6910d4d74a605f53.jpg" alt="Weight loss" />
+          <button id="subscribeBtn" onclick="subscribeNow()">Subscribe</button>
+        </div>
+
+        <div class="program-details">
+          <h3>Weight loss program</h3>
+          <p>30 days Duration Period</p>
+          <p>Rs.2,500/Month</p>
+          <p>Trainer : Sofiya thompson</p>
+          <div class="rating">★★★★★</div>
+        </div>
+      </div>
+
+      <div class="right-section">
+        <h3>The weight loss Program - 2025</h3>
+        <p>
+          Shed fat, boost energy, and build lifelong healthy habits with our expertly designed
+          Weight Loss Program. This plan is ideal for individuals aiming to burn calories efficiently,
+          tone their body, and stay motivated throughout their journey.
+        </p>
+
+        <div class="included">
+          <h4>Whats:Included</h4>
+          <ul>
+            <li>✅ Daily Guided Workouts</li>
+            <li>✅ Nutrition & Meal Plans</li>
+            <li>✅ Weekly Progress Tracking</li>
+            <li>✅ Motivational Challenges</li>
+            <li>✅ Expert Tips & Coaching</li>
+          </ul>
+        </div>
+
+        <div class="buttons-group">
+          <label><input type="radio" name="tab" checked /> Program overview</label>
+          <label><input type="radio" name="tab" /> Video sessions</label>
+        </div>
+
+        <button class="start-btn">Start here program</button>
+      </div>
+    </div>
+  </section>
+<footer class="footer">
+    <div class="footer-container">
+
+      <div class="footer-column">
+        <img src="logo.png" alt="Logo" class="logof">
+        <h3>About Us</h3>
+        <ul>
+          <li><a href="#">Who We Are</a></li>
+          <li><a href="#">Our Mission</a></li>
+          <li><a href="#">How It Works</a></li>
+          <li><a href="#">Success</a></li>
+          <li><a href="#">Courses</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#">Browse</a></li>
+          <li><a href="#">Packages</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="#">Support</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Feature</h3>
+        <ul>
+          <li><a href="#">HIIT</a></li>
+          <li><a href="#">Strength Yoga</a></li>
+          <li><a href="#">Cardio</a></li>
+          <li><a href="#">Cycling</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column contact">
+        <h3>Contact & Social</h3>
+        <p>123 saik Street, Chennai, TN</p>
+        <p>+91-7867980-688</p>
+        <p><a href="mailto:Fitness@Fitnesscenter.com">Fitness@Fitnesscenter.com</a></p>
+        <img src="dumbbell.jpg" alt="Fitness" class="footer-img">
+
+        <div class="social-icons">
+          <span>Follow Us On :</span>
+          <div class="icons">
+            <a href="#"><i class="fa-brands fa-google"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Fitness center. All rights reserved.</p>
+      <p><a href="#">Terms & Conditions</a> | <a href="#">Privacy Policy</a></p>
+    </div>
+  </footer>
+  <script>
+    function subscribeNow() {
+  const btn = document.getElementById("subscribeBtn");
+  btn.innerText = "Subscribed";
+  btn.style.backgroundColor = "#28a745";
+  btn.disabled = true;
+}
+
+  </script>
+</body>
+</html>

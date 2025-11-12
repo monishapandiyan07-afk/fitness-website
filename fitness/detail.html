@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plan Details</title>
+    <link rel="stylesheet" href="header.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #f8f9fb;
+      padding: 50px 5%;
+      color: #333;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 1.8rem;
+      margin-bottom: 30px;
+    }
+
+    .plans-container {
+      display: flex;
+      justify-content: center;
+      gap: 60px;
+      flex-wrap: wrap;
+    }
+
+    .plan {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+      padding: 25px 40px;
+      min-width: 260px;
+      text-align: left;
+      transition: 0.3s;
+    }
+
+    .plan:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .plan h3 {
+      text-align: center;
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+    }
+
+    .plan ul {
+      list-style: none;
+      line-height: 1.9;
+      color: #444;
+    }
+
+    .plan ul li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.95rem;
+    }
+
+    .plan ul li i {
+      color: #28a745;
+      font-size: 16px;
+    }
+
+     .plans {
+      display: flex;
+      gap: 30px;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 40px;
+    }
+
+    .plan-card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      width: 280px;
+      text-align: center;
+      padding: 30px 20px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .plan-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .plan-card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 10px;
+    }
+
+    .price {
+      font-size: 1.3rem;
+      margin-bottom: 15px;
+      font-weight: 600;
+    }
+
+    .price span {
+      color: #ff1e1e;
+    }
+
+    .trial {
+      display: inline-block;
+      padding: 6px 15px;
+      border-radius: 6px;
+      color: #fff;
+      font-size: 0.9rem;
+      font-weight: 500;
+      margin-bottom: 20px;
+    }
+
+    .no-trial {
+      background: #111;
+    }
+
+    .blue-trial {
+      background: #007bff;
+    }
+
+    .red-trial {
+      background: #ff1e1e;
+    }
+
+    ul {
+      text-align: left;
+      list-style: none;
+      margin-top: 15px;
+      margin-bottom: 20px;
+    }
+
+    ul li {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+      font-size: 0.95rem;
+    }
+
+    ul li span {
+      font-size: 1.2rem;
+    }
+
+    .true {
+      color: green;
+    }
+
+    .false {
+      color: red;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .btn {
+      padding: 8px 18px;
+      border-radius: 5px;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .subscribe {
+      background: #ff3b3b;
+      color: #fff;
+    }
+
+    .subscribe:hover {
+      background: #e02f2f;
+    }
+
+    .detail {
+      background: #fff;
+      border: 1px solid #ccc;
+    }
+
+    .detail:hover {
+      background: #eee;
+    }
+    @media (max-width: 768px) {
+      .plans-container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+
+  <!-- Font Awesome for icons -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="logo.jpg" alt="Logo">
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="/Home.html" class="active">Home</a></li>
+        <li><a href="/program.html">Programs</a></li>
+        <li><a href="/tracking.html">Tracking</a></li>
+        <li><a href="/subscription.html">Subscriptions</a></li>
+        <li><a href="/blog.html">Blogs</a></li>
+        <li><a href="/contact.html">Contact us</a></li>
+      </ul>
+
+      <div class="search-box">
+        <input type="text" placeholder="Search programs">
+        <i class="fa fa-search"></i>
+      </div>
+
+      <div class="icons">
+        <img src="person.jpg" alt="Profile" class="profile">
+       <a href="/wishlist.html"><i class="fa-regular fa-heart"></i></a>
+        
+         <button class="open-btn" onclick="openPopup()"><i class="fa-regular fa-bell"></i></button>
+
+  <div class="popup" id="popupBox">
+    <h2>Program Notification Messages</h2>
+    <p>1. New program Available</p>
+    <p><strong>New program Alert!</strong></p>
+    <p>Advanced fitnesswellness Techniques is now live. Start learning the latest in worldwide and user flows today.</p>
+    <button class="close-btn" onclick="closePopup()">Close</button>
+  </div>
+
+  <script>
+    const popup = document.getElementById("popupBox");
+
+    function openPopup() {
+      popup.style.display = "block";
+    }
+
+    function closePopup() {
+      popup.style.display = "none";
+    }
+  </script>
+       
+      </div>
+    </nav>
+  </header>
+<div class="plans">
+    <!-- Basic Plan -->
+    <div class="plan-card">
+      <h3>Basic Plan</h3>
+      <div class="price"><span>$7</span>/Mon</div>
+      <div class="trial no-trial">No Free Trial</div>
+      <ul>
+        <li><span class="true">✔</span> Limited Access only</li>
+        <li><span class="false">✖</span> Group challenges</li>
+        <li><span class="false">✖</span> All Resources</li>
+        <li><span class="false">✖</span> Nutrition tracking</li>
+        <li><span class="false">✖</span> Trainer support</li>
+      </ul>
+      <div class="buttons">
+        <button class="btn subscribe">Subscribe Now</button>
+        <button class="btn detail">View detail</button>
+      </div>
+    </div>
+
+    <!-- Premium Plan -->
+    <div class="plan-card">
+      <h3>Premium Plan</h3>
+      <div class="price" style="color:#007bff;"><span>$39</span>/Mon</div>
+      <div class="trial blue-trial">14 Days Free Trial</div>
+      <ul>
+        <li><span class="true">✔</span> Access to advanced workouts</li>
+        <li><span class="true">✔</span> Group challenges</li>
+        <li><span class="true">✔</span> All Resources</li>
+        <li><span class="true">✔</span> Nutrition tracking</li>
+        <li><span class="true">✔</span> Trainer support</li>
+      </ul>
+      <div class="buttons">
+        <button class="btn subscribe">Subscribe Now</button>
+        <button class="btn detail">View detail</button>
+      </div>
+    </div>
+
+    <!-- Standard Plan -->
+    <div class="plan-card">
+      <h3>Standard Plan</h3>
+      <div class="price"><span style="color:#ff1e1e;">$19</span>/Mon</div>
+      <div class="trial red-trial">7 Days Free Trial</div>
+      <ul>
+        <li><span class="true">✔</span> Access to advanced workouts</li>
+        <li><span class="true">✔</span> Group challenges</li>
+        <li><span class="false">✖</span> All Resources</li>
+        <li><span class="false">✖</span> Nutrition tracking</li>
+        <li><span class="false">✖</span> Trainer support</li>
+      </ul>
+      <div class="buttons">
+        <button class="btn subscribe">Subscribe Now</button>
+        <button class="btn detail">View detail</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Button actions (demo)
+    document.querySelectorAll('.subscribe').forEach(btn => {
+      btn.addEventListener('click', () => {
+        alert("Thank you for subscribing!");
+      });
+    });
+
+    document.querySelectorAll('.detail').forEach(btn => {
+      btn.addEventListener('click', () => {
+        alert("More details coming soon!");
+      });
+    });
+  </script>
+  <h2>Our Plan Details</h2>
+
+  <div class="plans-container">
+    <div class="plan">
+      <h3>Basic Plan details</h3>
+      <ul>
+        <li><i class="fas fa-check-circle"></i> ✅ Limited (Beginner only)</li>
+        <li><i class="fas fa-check-circle"></i> ✅ 10 Videos</li>
+        <li><i class="fas fa-check-circle"></i> ✅ Mobile Only</li>
+        <li><i class="fas fa-check-circle"></i> ✅ ₹199/month</li>
+      </ul>
+    </div>
+
+    <div class="plan">
+      <h3>Premium Plan details</h3>
+      <ul>
+        <li><i class="fas fa-check-circle"></i>✅ Basic to Intermediate</li>
+        <li><i class="fas fa-check-circle"></i>✅ 20+ Videos</li>
+        <li><i class="fas fa-check-circle"></i>✅ Mobile Only</li>
+        <li><i class="fas fa-check-circle"></i>✅ ₹499/month</li>
+      </ul>
+    </div>
+
+    <div class="plan">
+      <h3>Standard Plan details</h3>
+      <ul>
+        <li><i class="fas fa-check-circle"></i>✅ Full Access (All levels)</li>
+        <li><i class="fas fa-check-circle"></i>✅ 200+ HD Tutorials</li>
+        <li><i class="fas fa-check-circle"></i>✅ Mobile + Web</li>
+        <li><i class="fas fa-check-circle"></i>✅ ₹999/month</li>
+      </ul>
+    </div>
+  </div>
+<footer class="footer">
+    <div class="footer-container">
+
+      <div class="footer-column">
+        <img src="logo.png" alt="Logo" class="logof">
+        <h3>About Us</h3>
+        <ul>
+          <li><a href="#">Who We Are</a></li>
+          <li><a href="#">Our Mission</a></li>
+          <li><a href="#">How It Works</a></li>
+          <li><a href="#">Success</a></li>
+          <li><a href="#">Courses</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#">Browse</a></li>
+          <li><a href="#">Packages</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="#">Support</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Feature</h3>
+        <ul>
+          <li><a href="#">HIIT</a></li>
+          <li><a href="#">Strength Yoga</a></li>
+          <li><a href="#">Cardio</a></li>
+          <li><a href="#">Cycling</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column contact">
+        <h3>Contact & Social</h3>
+        <p>123 saik Street, Chennai, TN</p>
+        <p>+91-7867980-688</p>
+        <p><a href="mailto:Fitness@Fitnesscenter.com">Fitness@Fitnesscenter.com</a></p>
+        <img src="dumbbell.jpg" alt="Fitness" class="footer-img">
+
+        <div class="social-icons">
+          <span>Follow Us On :</span>
+          <div class="icons">
+            <a href="#"><i class="fa-brands fa-google"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Fitness center. All rights reserved.</p>
+      <p><a href="#">Terms & Conditions</a> | <a href="#">Privacy Policy</a></p>
+    </div>
+  </footer>
+  <script>
+    // Small JS animation (icon pulse effect on hover)
+    const icons = document.querySelectorAll('.plan i');
+    icons.forEach(icon => {
+      icon.addEventListener('mouseover', () => {
+        icon.style.transform = 'scale(1.3)';
+        icon.style.transition = '0.2s';
+      });
+      icon.addEventListener('mouseout', () => {
+        icon.style.transform = 'scale(1)';
+      });
+    });
+  </script>
+</body>
+</html>

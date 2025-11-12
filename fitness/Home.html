@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fitness Gym</title>
+  <link rel="stylesheet" href="header.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #fff;
+      color: #333;
+      line-height: 1.6;
+    } 
+
+    .head {
+      background: url('055f3f976cddd9c0099a7cb8e57d8ec548eb93cd.jpg') no-repeat center/cover;
+      height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+    }
+
+    .head h1 {
+      font-size: 3rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .head p {
+      font-size: 1.2rem;
+      margin-bottom: 1rem;
+    }
+
+    .btn {
+      background: #ff1e1e;
+      color: #fff;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #e01b1b;
+    }
+
+    section {
+      padding: 60px 10%;
+      text-align: center;
+    }
+
+    h2.section-title {
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+      position: relative;
+      display: inline-block;
+    }
+
+    h2.section-title::after {
+      content: "";
+      width: 60px;
+      height: 3px;
+      background: #ff1e1e;
+      display: block;
+      margin: 10px auto 0;
+    }
+
+    .choose-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .choose-box {
+      width: 300px;
+      background: #f9f9f9;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 20px;
+      text-align: center;
+    }
+
+    .choose-box img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    /* ---------- ABOUT US ---------- */
+    .about {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+      margin-top: 40px;
+    }
+
+    .about img {
+      width: 350px;
+      border-radius: 10px;
+    }
+
+    .about p {
+      max-width: 500px;
+      font-size: 1.1rem;
+    }
+
+    /* ---------- POPULAR PROGRAMS ---------- */
+    .programs {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .program-card {
+      width: 250px;
+      background: #f9f9f9;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+
+    .program-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .program-card h3 {
+      margin: 10px 0;
+      color: black;
+    }
+.program-card p{
+          margin: 10px 0;
+          color: #e01b1b;
+
+}
+    .program-card button {
+      margin-bottom: 15px;
+      background: #000;
+      width: 133px;
+      height: 34px;
+      opacity: 1;
+      color: #fff;
+      border-radius: 10px;
+
+    }
+
+    /* ---------- SUBSCRIPTION ---------- */
+        .plans {
+      display: flex;
+      gap: 30px;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 40px;
+    }
+    .plan-card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      width: 280px;
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+    .plan-card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 10px;
+    }
+
+    .price {
+      font-size: 1.3rem;
+      margin-bottom: 15px;
+      font-weight: 600;
+    }
+
+    .price span {
+      color: #ff1e1e;
+    }
+
+    .trial {
+      display: inline-block;
+      padding: 6px 15px;
+      border-radius: 6px;
+      color: #fff;
+      font-size: 0.9rem;
+      font-weight: 500;
+      margin-bottom: 20px;
+    }
+
+    .no-trial {
+      background: #111;
+    }
+
+    .blue-trial {
+      background: #007bff;
+    }
+
+    .red-trial {
+      background: #ff1e1e;
+    }
+
+    ul {
+      text-align: left;
+      list-style: none;
+      margin-top: 15px;
+      margin-bottom: 20px;
+    }
+
+    ul li {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+      font-size: 0.95rem;
+    }
+
+    ul li span {
+      font-size: 1.2rem;
+    }
+
+    .true {
+      color: green;
+    }
+
+    .false {
+      color: red;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .btn {
+      padding: 8px 18px;
+      border-radius: 5px;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .subscribe {
+      background: #ff3b3b;
+      color: #fff;
+    }
+
+    .subscribe:hover {
+      background: #e02f2f;
+    }
+
+    .detail {
+      background: #fff;
+      border: 1px solid #ccc;
+      color: #000;
+    }
+
+   
+    /* ---------- TRAINERS ---------- */
+    .trainers {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .trainer-card {
+      width: 250px;
+      background: #f9f9f9;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      padding-bottom: 15px;
+    }
+
+    .trainer-card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 10px 10px 0 0;
+    }
+
+    .trainer-card h4 {
+      margin-top: 10px;
+    }
+
+    /* ---------- FAQ ---------- */
+    .faq {
+      max-width: 700px;
+      margin: 0 auto;
+      text-align: left;
+    }
+
+    .faq-item {
+      background: #f9f9f9;
+      border-radius: 10px;
+      margin-bottom: 10px;
+      padding: 15px 20px;
+      cursor: pointer;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .faq-question {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 600;
+    }
+
+    .faq-answer {
+      display: none;
+      margin-top: 10px;
+      color: #555;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+      color: #fff;
+      margin-top: 40px;
+    }
+
+    @media(max-width:768px){
+      .about { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="logo.jpg" alt="Logo">
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="/Home.html" class="active">Home</a></li>
+        <li><a href="/program.html">Programs</a></li>
+        <li><a href="/tracking.html">Tracking</a></li>
+        <li><a href="/subscription.html">Subscriptions</a></li>
+        <li><a href="/blog.html">Blogs</a></li>
+        <li><a href="/contact.html">Contact us</a></li>
+      </ul>
+
+      <div class="search-box">
+        <input type="text" placeholder="Search programs">
+        <i class="fa fa-search"></i>
+      </div>
+
+      <div class="icons">
+        <img src="person.jpg" alt="Profile" class="profile">
+       <a href="/wishlist.html"><i class="fa-regular fa-heart"></i></a>
+        
+         <button class="open-btn" onclick="openPopup()"><i class="fa-regular fa-bell"></i></button>
+
+  <div class="popup" id="popupBox">
+    <h2>Program Notification Messages</h2>
+    <p>1. New program Available</p>
+    <p><strong>New program Alert!</strong></p>
+    <p>Advanced fitnesswellness Techniques is now live. Start learning the latest in worldwide and user flows today.</p>
+    <button class="close-btn" onclick="closePopup()">Close</button>
+  </div>
+
+  <script>
+    const popup = document.getElementById("popupBox");
+
+    function openPopup() {
+      popup.style.display = "block";
+    }
+
+    function closePopup() {
+      popup.style.display = "none";
+    }
+  </script>
+       
+      </div>
+    </nav>
+  </header>
+  <!-- HERO -->
+  <section class="head">
+    <h1>Transform Your Body</h1>
+    <p>Lead Your Life</p>
+    <button class="btn">Join Now</button>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section id="why">
+    <h2 class="section-title">Why Choose Us</h2>
+    <div class="choose-container">
+      <div class="choose-box"><img src="f8a68fd58942fcce1d4c64707312a356c45f5178 (1).jpg"><h3>Personal Training</h3></div>
+      <div class="choose-box"><img src="6a87ab7d43553ceed211a28c767aacf31551e9c6.jpg"><h3>Modern Equipment</h3></div>
+      <div class="choose-box"><img src="8788a2a56ecf8378b0740b1045fd95de26e733d6.jpg"><h3>Healthy Lifestyle</h3></div>
+      <div class="choose-box"><img src="8d396a6a394b28faae43a263742c886107cf7325.jpg"><h3>Healthy Lifestyle</h3></div>
+    </div>
+  </section>
+
+  <!-- ABOUT US -->
+  <section id="about">
+    <h2 class="section-title">About Us</h2>
+    <div class="about">
+      <img src="94a99ebc75e5e743bf4bf7085c0e0cee047abd05.jpg">
+      <p>We provide personal fitness programs to ensure you achieve your health goals effectively. Our certified trainers and modern facilities offer the best environment to build your strength and confidence.</p>
+    </div>
+  </section>
+
+  <!-- PROGRAMS -->
+  <section id="programs">
+    <h2 class="section-title">Popular Programs</h2>
+    <div class="programs">
+      <div class="program-card"><img src="4c37e18d7c9af0f7e0ef6ad79d660631800ee003.jpg"><h3>Improve Flexibility</h3><p>Trainer : Thompson<br>Rupees:2500/Month</p><button>Start Now</button></div>
+      <div class="program-card"><img src="de89f0196197526bcec256209ba2a9b881de99f2.jpg"><h3>Improve Flexibility</h3><p>Trainer : Thompson<br>Rupees:2500/Month</p><button>Start Now</button></div>
+      <div class="program-card"><img src="61dd2e89f8a517785c825169e75c3f6ce7da32e8.jpg"><h3>Improve Flexibility</h3><p>Trainer : Thompson<br>Rupees:2500/Month</p><button>Start Now</button></div>
+      <div class="program-card"><img src="f8a68fd58942fcce1d4c64707312a356c45f5178 (1).jpg"><h3>Improve Flexibility</h3><p>Trainer : Thompson<br>Rupees:2500/Month</p><button>Start Now</button></div>
+    </div>
+  </section>
+
+  <!-- SUBSCRIPTION -->
+  <section id="plans">
+    <h2 class="section-title">Subscription</h2>
+    <div class="plans">
+    <!-- Basic Plan -->
+    <div class="plan-card">
+      <h3>Basic Plan</h3>
+      <div class="price"><span>$7</span>/Mon</div>
+      <div class="trial no-trial">No Free Trial</div>
+      <ul>
+        <li><span class="true">✔</span> Limited Access only</li>
+        <li><span class="false">✖</span> Group challenges</li>
+        <li><span class="false">✖</span> All Resources</li>
+        <li><span class="false">✖</span> Nutrition tracking</li>
+        <li><span class="false">✖</span> Trainer support</li>
+      </ul>
+      <div class="buttons">
+        <button class="btn subscribe">Subscribe Now</button>
+        <button class="btn detail">View detail</button>
+      </div>
+    </div>
+
+    <!-- Premium Plan -->
+    <div class="plan-card">
+      <h3>Premium Plan</h3>
+      <div class="price" style="color:#007bff;"><span>$39</span>/Mon</div>
+      <div class="trial blue-trial">14 Days Free Trial</div>
+      <ul>
+        <li><span class="true">✔</span> Access to advanced workouts</li>
+        <li><span class="true">✔</span> Group challenges</li>
+        <li><span class="true">✔</span> All Resources</li>
+        <li><span class="true">✔</span> Nutrition tracking</li>
+        <li><span class="true">✔</span> Trainer support</li>
+      </ul>
+      <div class="buttons">
+        <button class="btn subscribe">Subscribe Now</button>
+        <button class="btn detail">View detail</button>
+      </div>
+    </div>
+
+    <!-- Standard Plan -->
+    <div class="plan-card">
+      <h3>Standard Plan</h3>
+      <div class="price"><span style="color:#ff1e1e;">$19</span>/Mon</div>
+      <div class="trial red-trial">7 Days Free Trial</div>
+      <ul>
+        <li><span class="true">✔</span> Access to advanced workouts</li>
+        <li><span class="true">✔</span> Group challenges</li>
+        <li><span class="false">✖</span> All Resources</li>
+        <li><span class="false">✖</span> Nutrition tracking</li>
+        <li><span class="false">✖</span> Trainer support</li>
+      </ul>
+      <div class="buttons">
+        <button class="btn subscribe">Subscribe Now</button>
+        <button class="btn detail">View detail</button>
+      </div>
+    </div>
+  </div>
+
+  
+  </section>
+
+  <!-- TRAINERS -->
+  <section id="trainers">
+    <h2 class="section-title">Our Trainers</h2>
+    <div class="trainers">
+      <div class="trainer-card"><img src="83e848b8693bc02619be7914b4a14ed292c77987.jpg"><h4>John Smith</h4><p>Strength Coach</p></div>
+      <div class="trainer-card"><img src="f8a68fd58942fcce1d4c64707312a356c45f5178 (1).jpg"><h4>Sarah Johnson</h4><p>Yoga Trainer</p></div>
+      <div class="trainer-card"><img src="ff9997331f43b00b0f4447120719d135725639ed.jpg"><h4>Mike Lee</h4><p>Boxing Coach</p></div>
+         <div class="trainer-card"><img src="f6b4decf49792128ee17331ca94c75252ddf1fb5.jpg"><h4>Mike Lee</h4><p>Boxing Coach</p></div>
+</div>
+  </section>
+
+  <section id="faq">
+    <h2 class="section-title">Frequently Asked Questions (FAQ)</h2>
+    <div class="faq">
+      <div class="faq-item">
+        <div class="faq-question">1. Do I need to be fit before joining? <span>+</span></div>
+        <div class="faq-answer">No, our programs are designed for all fitness levels. Trainers guide you personally.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">2. What types of classes do you offer? <span>+</span></div>
+        <div class="faq-answer">We offer Yoga, Crossfit, Boxing, Zumba, and Strength Training sessions.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">3. Can I try a class before committing? <span>+</span></div>
+        <div class="faq-answer">Yes, you can take a free trial class before joining our plans.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">4. What equipment do I need for online classes? <span>+</span></div>
+        <div class="faq-answer">You’ll just need basic gym gear — a mat, dumbbells, and a stable internet connection.</div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-container">
+
+      <div class="footer-column">
+        <img src="logo.jpg" alt="Logo" class="logof">
+        <h3>About Us</h3>
+        <ul>
+          <li><a href="#">Who We Are</a></li>
+          <li><a href="#">Our Mission</a></li>
+          <li><a href="#">How It Works</a></li>
+          <li><a href="#">Success</a></li>
+          <li><a href="#">Courses</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#">Browse</a></li>
+          <li><a href="#">Packages</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="#">Support</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Feature</h3>
+        <ul>
+          <li><a href="#">HIIT</a></li>
+          <li><a href="#">Strength Yoga</a></li>
+          <li><a href="#">Cardio</a></li>
+          <li><a href="#">Cycling</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column contact">
+        <h3>Contact & Social</h3>
+        <p>123 saik Street, Chennai, TN</p>
+        <p>+91-7867980-688</p>
+        <p><a href="mailto:Fitness@Fitnesscenter.com">Fitness@Fitnesscenter.com</a></p>
+        <img src="dumbbell.jpg" alt="Fitness" class="footer-img">
+
+        <div class="social-icons">
+          <span>Follow Us On :</span>
+          <div class="icons">
+            <a href="#"><i class="fa-brands fa-google"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Fitness center. All rights reserved.</p>
+      <p><a href="#">Terms & Conditions</a> | <a href="#">Privacy Policy</a></p>
+    </div>
+  </footer>
+
+  <script>
+    const faqs = document.querySelectorAll(".faq-item");
+    faqs.forEach(item => {
+      item.addEventListener("click", () => {
+        const answer = item.querySelector(".faq-answer");
+        const symbol = item.querySelector("span");
+        if (answer.style.display === "block") {
+          answer.style.display = "none";
+          symbol.textContent = "+";
+        } else {
+          answer.style.display = "block";
+          symbol.textContent = "-";
+        }
+      });
+    });
+  </script>
+  <script>
+    // Button actions (demo)
+    document.querySelectorAll('.subscribe').forEach(btn => {
+      btn.addEventListener('click', () => {
+        alert("Thank you for subscribing!");
+      });
+    });
+
+    document.querySelectorAll('.detail').forEach(btn => {
+      btn.addEventListener('click', () => {
+        alert("More details coming soon!");
+      });
+    });
+  </script>
+</body>
+</html>
